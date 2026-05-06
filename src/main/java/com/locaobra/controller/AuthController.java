@@ -58,13 +58,12 @@ public class AuthController {
 
             String login = (String) auth.getPrincipal();
 
-            // BUSCA NO BANCO: Aqui pegamos o nome real (ex: Kaiqui Costa)
             return usuarioRepository.findByLogin(login)
                 .map(user -> {
                     Map<String, Object> response = new HashMap<>();
                     response.put("logado", true);
                     response.put("login", user.getLogin());
-                    response.put("nome", user.getNome()); // Pega o nome da coluna 'nome'
+                    response.put("nome", user.getNome());
                     response.put("tipo", user.getTipo());
                     response.put("id", user.getId());
                     return ResponseEntity.ok(response);
