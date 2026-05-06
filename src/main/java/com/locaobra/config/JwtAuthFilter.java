@@ -27,8 +27,8 @@ public class JwtAuthFilter extends OncePerRequestFilter {
 
     @Override
     protected void doFilterInternal(HttpServletRequest request,
-                                    HttpServletResponse response,
-                                    FilterChain filterChain) throws ServletException, IOException {
+            HttpServletResponse response,
+            FilterChain filterChain) throws ServletException, IOException {
 
         String authHeader = request.getHeader("Authorization");
 
@@ -52,8 +52,7 @@ public class JwtAuthFilter extends OncePerRequestFilter {
                     var auth = new UsernamePasswordAuthenticationToken(
                             login,
                             null,
-                            List.of(new SimpleGrantedAuthority("ROLE_" + usuario.getTipo().name()))
-                    );
+                            List.of(new SimpleGrantedAuthority("ROLE" + usuario.getTipo().name())));
                     SecurityContextHolder.getContext().setAuthentication(auth);
                 }
             });

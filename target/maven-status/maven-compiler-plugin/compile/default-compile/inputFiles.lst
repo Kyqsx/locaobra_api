@@ -22,6 +22,7 @@ C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\enums\StatusPa
 C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\entity\Cliente.java
 C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\repository\AluguelRepository.java
 C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\exception\BusinessException.java
+C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\dto\request\SignupRequest.java
 C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\entity\Aluguel.java
 C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\controller\DashboardController.java
 C:\Users\User\Documents\locaobra-final\src\main\java\com\locaobra\repository\UsuarioRepository.java
